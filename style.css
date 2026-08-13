@@ -1,0 +1,3427 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+
+/* =========================================================
+   MAIN HERO
+========================================================= */
+
+.csc-hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: 110px 0;
+    font-family: 'Outfit', sans-serif;
+    background: #03264d;
+}
+
+
+/* =========================================================
+   BACKGROUND IMAGE
+========================================================= */
+
+.csc-hero-bg-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+
+    background-image: url('http://localhost/certified%20safety%20courses/wp-content/uploads/2026/08/ChatGPT-Image-Aug-11-2026-08_12_28-PM.png');
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    z-index: 0;
+
+    transform: scale(1.02);
+    animation: csc-bgZoom 18s ease-in-out infinite alternate;
+}
+
+
+/* =========================================================
+   LIGHT OVERLAY
+========================================================= */
+
+.csc-hero-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background:
+        linear-gradient(90deg,
+            rgba(3, 38, 77, 0.90) 0%,
+            rgba(3, 38, 77, 0.78) 25%,
+            rgba(3, 38, 77, 0.52) 48%,
+            rgba(3, 38, 77, 0.22) 70%,
+            rgba(3, 38, 77, 0.05) 100%);
+}
+
+
+/* =========================================================
+   SUBTLE BOTTOM OVERLAY
+========================================================= */
+
+.csc-hero-section::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+
+    background:
+        linear-gradient(180deg,
+            rgba(3, 38, 77, 0.05) 0%,
+            rgba(3, 38, 77, 0.02) 70%,
+            rgba(3, 38, 77, 0.35) 100%);
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.csc-hero-container {
+    position: relative;
+    z-index: 3;
+
+    width: 100%;
+    max-width: 1280px;
+
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.csc-hero-content {
+    width: 100%;
+    max-width: 690px;
+
+    color: #ffffff;
+    text-align: left;
+}
+
+
+/* =========================================================
+   BADGE
+========================================================= */
+
+.csc-hero-badge {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 8px 18px 8px 8px;
+
+    margin-bottom: 28px;
+
+    border: 1px solid rgba(8, 155, 170, 0.45);
+    border-radius: 50px;
+
+    background: rgba(3, 38, 77, 0.55);
+
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+
+    backdrop-filter: blur(8px);
+
+    opacity: 0;
+    transform: translateY(25px);
+}
+
+.csc-hero-section.csc-visible .csc-hero-badge {
+    animation: cscFadeUp 0.7s ease forwards;
+}
+
+.csc-hero-badge span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 48px;
+    height: 28px;
+
+    margin-right: 10px;
+
+    border-radius: 30px;
+
+    background: #089baa;
+    color: #ffffff;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.csc-hero-title {
+    margin: 0 0 25px;
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: clamp(44px, 5.2vw, 70px);
+
+    line-height: 1.04;
+
+    font-weight: 700;
+
+    letter-spacing: -2px;
+
+    color: #ffffff;
+}
+
+
+/* Each line */
+
+.csc-hero-title .csc-line {
+    display: block;
+
+    overflow: hidden;
+
+    margin-bottom: 5px;
+}
+
+
+/* Individual words */
+
+.csc-hero-title .csc-word {
+    display: inline-block;
+
+    margin-right: 8px;
+
+    opacity: 0;
+
+    transform: translateY(55px);
+}
+
+
+/* Word animation */
+
+.csc-hero-section.csc-visible .csc-hero-title .csc-word {
+    animation:
+        cscWordReveal 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+
+/* =========================================================
+   STAGGER ANIMATION
+========================================================= */
+
+.csc-hero-section.csc-visible .csc-hero-title .csc-word:nth-child(1) {
+    animation-delay: 0.10s;
+}
+
+.csc-hero-section.csc-visible .csc-hero-title .csc-word:nth-child(2) {
+    animation-delay: 0.18s;
+}
+
+.csc-hero-section.csc-visible .csc-hero-title .csc-word:nth-child(3) {
+    animation-delay: 0.26s;
+}
+
+.csc-hero-section.csc-visible .csc-hero-title .csc-word:nth-child(4) {
+    animation-delay: 0.34s;
+}
+
+.csc-hero-section.csc-visible .csc-hero-title .csc-word:nth-child(5) {
+    animation-delay: 0.42s;
+}
+
+.csc-hero-section.csc-visible .csc-hero-title .csc-word:nth-child(6) {
+    animation-delay: 0.50s;
+}
+
+.csc-hero-section.csc-visible .csc-hero-title .csc-word:nth-child(7) {
+    animation-delay: 0.58s;
+}
+
+
+/* =========================================================
+   TEAL HIGHLIGHT
+========================================================= */
+
+.csc-highlight-teal {
+    position: relative;
+
+    color: #089baa !important;
+
+    text-shadow:
+        0 0 25px rgba(8, 155, 170, 0.25);
+}
+
+
+/* Underline */
+
+.csc-highlight-teal::after {
+    content: '';
+
+    position: absolute;
+
+    left: 0;
+    bottom: 2px;
+
+    width: 100%;
+    height: 5px;
+
+    border-radius: 10px;
+
+    background: linear-gradient(90deg,
+            #089baa,
+            rgba(8, 155, 170, 0.15));
+
+    transform: scaleX(0);
+    transform-origin: left;
+}
+
+.csc-hero-section.csc-visible .csc-highlight-teal::after {
+    animation:
+        cscUnderline 0.8s ease 0.75s forwards;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.csc-hero-description {
+    max-width: 640px;
+
+    margin: 0 0 34px;
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: 17px;
+    line-height: 1.8;
+
+    font-weight: 400;
+
+    color: rgba(255, 255, 255, 0.88);
+
+    opacity: 0;
+    transform: translateY(25px);
+}
+
+.csc-hero-section.csc-visible .csc-hero-description {
+    animation:
+        cscFadeUp 0.8s ease 0.65s forwards;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.csc-hero-buttons {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    flex-wrap: wrap;
+
+    opacity: 0;
+    transform: translateY(25px);
+}
+
+.csc-hero-section.csc-visible .csc-hero-buttons {
+    animation:
+        cscFadeUp 0.8s ease 0.82s forwards;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   SAME DESIGN AS COURSES BUTTON
+========================================================= */
+
+.csc-btn-primary {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    min-height: 52px;
+
+    padding: 0 24px;
+
+    background: #089baa;
+
+    color: #ffffff !important;
+
+    border-radius: 9px;
+
+    text-decoration: none !important;
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: .8px;
+
+    text-transform: uppercase;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 12px 28px rgba(8, 155, 170, .20);
+
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        box-shadow .3s ease;
+}
+
+
+/* Primary ripple */
+
+.csc-btn-primary::before {
+    content: "";
+
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .15);
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    transition:
+        width .55s ease,
+        height .55s ease;
+}
+
+
+/* Primary hover */
+
+.csc-btn-primary:hover {
+    background: #03264d;
+
+    color: #ffffff !important;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 16px 35px rgba(3, 38, 77, .20);
+}
+
+.csc-btn-primary:hover::before {
+    width: 280px;
+    height: 280px;
+}
+
+
+/* Keep SVG above ripple */
+
+.csc-btn-primary span,
+.csc-btn-primary svg {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Same arrow/icon behavior */
+
+.csc-btn-primary svg {
+    width: 20px;
+    height: 20px;
+
+    transition:
+        transform .3s ease;
+}
+
+.csc-btn-primary:hover svg {
+    transform: translateX(5px);
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+   SAME DESIGN / HOVER AS PRIMARY
+========================================================= */
+
+.csc-btn-secondary {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    min-height: 52px;
+
+    padding: 0 24px;
+
+    background: #089baa;
+
+    color: #ffffff !important;
+
+    border: 0;
+
+    border-radius: 9px;
+
+    text-decoration: none !important;
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: .8px;
+
+    text-transform: uppercase;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 12px 28px rgba(8, 155, 170, .20);
+
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        box-shadow .3s ease;
+}
+
+
+/* Secondary ripple */
+
+.csc-btn-secondary::before {
+    content: "";
+
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .15);
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    transition:
+        width .55s ease,
+        height .55s ease;
+}
+
+
+/* Secondary hover */
+
+.csc-btn-secondary:hover {
+    background: #03264d;
+
+    color: #ffffff !important;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 16px 35px rgba(3, 38, 77, .20);
+}
+
+.csc-btn-secondary:hover::before {
+    width: 280px;
+    height: 280px;
+}
+
+
+/* Text above ripple */
+
+.csc-btn-secondary span {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.csc-hero-stats {
+    display: flex;
+    align-items: center;
+
+    gap: 42px;
+
+    margin-top: 42px;
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    opacity: 0;
+    transform: translateY(25px);
+}
+
+.csc-hero-section.csc-visible .csc-hero-stats {
+    animation:
+        cscFadeUp 0.8s ease 1s forwards;
+}
+
+.csc-stat-item {
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+
+    transition: transform 0.3s ease;
+}
+
+.csc-stat-item:hover {
+    transform: translateY(-4px);
+}
+
+.csc-stat-number {
+    font-family: 'Outfit', sans-serif;
+
+    font-size: 21px;
+
+    line-height: 1.2;
+
+    font-weight: 800;
+
+    color: #089baa;
+}
+
+.csc-stat-label {
+    margin-top: 5px;
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    color: rgba(255, 255, 255, 0.68);
+
+    letter-spacing: 0.2px;
+}
+
+
+/* =========================================================
+   STAT SEPARATORS
+========================================================= */
+
+.csc-stat-item:not(:last-child)::after {
+    content: '';
+
+    position: absolute;
+
+    right: -22px;
+    top: 5px;
+
+    width: 1px;
+    height: 38px;
+
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+/* =========================================================
+   BACKGROUND ZOOM
+========================================================= */
+
+@keyframes csc-bgZoom {
+
+    0% {
+        transform: scale(1.02);
+    }
+
+    100% {
+        transform: scale(1.07);
+    }
+
+}
+
+
+/* =========================================================
+   FADE UP
+========================================================= */
+
+@keyframes cscFadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   WORD REVEAL
+========================================================= */
+
+@keyframes cscWordReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(55px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   UNDERLINE
+========================================================= */
+
+@keyframes cscUnderline {
+
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 992px) {
+
+    .csc-hero-section {
+        min-height: 800px;
+        padding: 90px 0;
+    }
+
+    .csc-hero-container {
+        padding: 0 25px;
+    }
+
+    .csc-hero-content {
+        max-width: 680px;
+    }
+
+    .csc-hero-title {
+        font-size: clamp(40px, 7vw, 60px);
+    }
+
+    .csc-hero-section::before {
+        background:
+            linear-gradient(90deg,
+                rgba(3, 38, 77, 0.88) 0%,
+                rgba(3, 38, 77, 0.68) 45%,
+                rgba(3, 38, 77, 0.30) 75%,
+                rgba(3, 38, 77, 0.10) 100%);
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .csc-hero-section {
+        min-height: 760px;
+        padding: 80px 0 70px;
+        align-items: center;
+    }
+
+    .csc-hero-section::before {
+        background:
+            linear-gradient(90deg,
+                rgba(3, 38, 77, 0.84),
+                rgba(3, 38, 77, 0.68));
+    }
+
+    .csc-hero-container {
+        padding: 0 20px;
+    }
+
+    .csc-hero-content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .csc-hero-badge {
+        margin-bottom: 22px;
+        font-size: 10px;
+    }
+
+    .csc-hero-title {
+        font-size: clamp(34px, 10vw, 48px);
+        line-height: 1.08;
+        letter-spacing: -1px;
+        margin-bottom: 22px;
+    }
+
+    .csc-hero-title .csc-word {
+        margin-right: 5px;
+    }
+
+    .csc-hero-description {
+        max-width: 580px;
+
+        margin-left: auto;
+        margin-right: auto;
+
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+    .csc-hero-buttons {
+        justify-content: center;
+    }
+
+    .csc-hero-stats {
+        justify-content: center;
+
+        gap: 25px;
+
+        margin-top: 35px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .csc-hero-section {
+        min-height: 720px;
+
+        padding: 70px 0 60px;
+    }
+
+    .csc-hero-title {
+        font-size: 32px;
+    }
+
+    .csc-hero-description {
+        font-size: 14px;
+    }
+
+    .csc-hero-buttons {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+    .csc-btn-primary,
+    .csc-btn-secondary {
+        width: 100%;
+
+        min-height: 52px;
+    }
+
+    .csc-hero-stats {
+        flex-wrap: wrap;
+
+        gap: 20px;
+    }
+
+    .csc-stat-item:not(:last-child)::after {
+        display: none;
+    }
+
+    .csc-stat-number {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .csc-hero-bg-image,
+    .csc-hero-section.csc-visible .csc-hero-title .csc-word,
+    .csc-hero-section.csc-visible .csc-hero-badge,
+    .csc-hero-section.csc-visible .csc-hero-description,
+    .csc-hero-section.csc-visible .csc-hero-buttons,
+    .csc-hero-section.csc-visible .csc-hero-stats {
+
+        animation: none !important;
+
+        opacity: 1 !important;
+
+        transform: none !important;
+    }
+
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* =========================================================
+   MAIN SECTION
+========================================================= */
+
+.csc-about-section {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    padding: 80px 0;
+    background: #ffffff;
+    font-family: 'Outfit', sans-serif;
+    color: #03264d;
+}
+
+.csc-about-section::before {
+    content: "";
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    border-radius: 50%;
+    background: rgba(8, 155, 170, 0.045);
+    top: -260px;
+    right: -150px;
+    pointer-events: none;
+}
+
+.csc-about-section::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: rgba(3, 38, 77, 0.025);
+    bottom: -230px;
+    left: -180px;
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.csc-about-container {
+    position: relative;
+    z-index: 2;
+
+    width: calc(100% - 60px);
+    max-width: 1320px;
+
+    height: 700px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
+    column-gap: 70px;
+
+    align-items: stretch;
+}
+
+
+/* =========================================================
+   LEFT SIDE
+========================================================= */
+
+.csc-about-left {
+    position: relative;
+
+    width: 100%;
+    height: 700px;
+    min-height: 700px;
+
+    opacity: 0;
+    transform: translateX(-45px);
+
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.csc-about-section.csc-visible .csc-about-left {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* =========================================================
+   IMAGE WRAPPER
+========================================================= */
+
+.csc-about-image-wrap {
+    position: absolute;
+
+    left: 0;
+    top: 25px;
+
+    width: calc(100% - 55px);
+    height: 650px;
+
+    border-radius: 30px;
+
+    background: #089baa;
+
+    box-shadow:
+        0 35px 80px rgba(3, 38, 77, 0.16);
+
+    overflow: visible;
+}
+
+
+/* =========================================================
+   TEAL BACK SHAPE
+========================================================= */
+
+.csc-about-image-wrap::before {
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+    height: 355px;
+
+    right: -25px;
+    top: -27px;
+
+    border-radius: 32px;
+
+    background: #089baa;
+
+    z-index: -1;
+}
+
+
+/* =========================================================
+   MAIN IMAGE
+========================================================= */
+
+.csc-about-image {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    background-image:
+        linear-gradient(180deg,
+            rgba(3, 38, 77, 0.02),
+            rgba(3, 38, 77, 0.12)),
+        url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1400&q=90');
+
+    background-size: cover;
+    background-position: center;
+
+    transition: transform 0.7s ease;
+}
+
+.csc-about-image-wrap:hover .csc-about-image {
+    transform: scale(1.018);
+}
+
+
+/* =========================================================
+   QUALITY CARD
+========================================================= */
+
+.csc-quality-card {
+    position: absolute;
+
+    z-index: 20;
+
+    left: -53px;
+    bottom: 42px;
+
+    width: 150px;
+    height: 190px;
+
+    padding: 20px 15px;
+
+    box-sizing: border-box;
+
+    border-radius: 22px;
+
+    background: #089baa;
+
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    box-shadow:
+        0 25px 55px rgba(3, 38, 77, 0.20);
+
+    animation: cscQualityFloat 4s ease-in-out infinite;
+}
+
+
+/* Shield */
+
+.csc-quality-icon {
+    width: 55px;
+    height: 55px;
+
+    margin-bottom: 11px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid rgba(255, 255, 255, 0.85);
+
+    border-radius: 50%;
+
+    flex-shrink: 0;
+}
+
+.csc-quality-icon svg {
+    width: 30px;
+    height: 30px;
+}
+
+
+/* 100% */
+
+.csc-quality-number {
+    display: block;
+
+    font-size: 30px;
+    line-height: 1;
+
+    font-weight: 800;
+
+    margin-bottom: 7px;
+}
+
+
+/* Quality Safety Education */
+
+.csc-quality-text {
+    display: block;
+
+    font-size: 13px;
+    line-height: 1.35;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   ROTATING CIRCLE
+========================================================= */
+
+.csc-rotating-circle {
+    position: absolute;
+
+    z-index: 25;
+
+    width: 170px;
+    height: 170px;
+
+    right: -80px;
+    bottom: -35px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 22px 55px rgba(3, 38, 77, 0.18);
+
+    animation: cscRotate 17s linear infinite;
+}
+
+
+/* Inner ring */
+
+.csc-rotating-circle::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 11px;
+
+    border-radius: 50%;
+
+    border: 1px dashed rgba(8, 155, 170, 0.45);
+}
+
+
+/* Circle SVG */
+
+.csc-rotating-circle svg {
+    width: 100%;
+    height: 100%;
+
+    overflow: visible;
+}
+
+.csc-rotating-circle text {
+    fill: #03264d;
+
+    font-size: 8.2px;
+
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+}
+
+
+/* Circle center */
+
+.csc-circle-center {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 66px;
+    height: 66px;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background: #089baa;
+
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 10px 28px rgba(8, 155, 170, 0.32);
+}
+
+.csc-circle-center svg {
+    width: 31px;
+    height: 31px;
+}
+
+
+/* =========================================================
+   DOTS
+========================================================= */
+
+.csc-dots {
+    position: absolute;
+
+    left: 20px;
+    bottom: -106px;
+
+    width: 175px;
+    height: 90px;
+
+    background-image:
+        radial-gradient(#089baa 1.8px,
+            transparent 1.8px);
+
+    background-size: 22px 22px;
+
+    opacity: 0.38;
+
+    pointer-events: none;
+
+    z-index: 1;
+}
+
+
+/* =========================================================
+   CURVED LINE
+   IMAGE STYLE - SMOOTH DOTTED ARC
+========================================================= */
+
+.csc-curved-line {
+    position: absolute;
+
+    z-index: 30;
+
+    /*
+     * Circle ke right side par line
+     */
+    right: -110px;
+    bottom: -50px;
+
+    width: 75px;
+    height: 200px;
+
+    pointer-events: none;
+
+    overflow: visible;
+}
+
+
+/* SVG */
+
+.csc-curved-line svg {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    overflow: visible;
+}
+
+
+/* Dotted curved path */
+
+.csc-curved-line-path {
+    fill: none;
+
+    stroke: #089baa;
+
+    stroke-width: 1.2;
+
+    stroke-linecap: round;
+
+    stroke-dasharray: 2 6;
+
+    opacity: 0.52;
+}
+
+
+/* Top + Bottom dots */
+
+.csc-curved-line-dot {
+    fill: #089baa;
+
+    opacity: 0.95;
+}
+
+
+/* Soft glow around dots */
+
+.csc-curved-line-glow {
+    fill: #089baa;
+
+    opacity: 0.10;
+}
+
+
+/* =========================================================
+   RIGHT SIDE
+========================================================= */
+
+.csc-about-right {
+    width: 100%;
+    height: 700px;
+    min-height: 700px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-start;
+
+    opacity: 0;
+    transform: translateX(45px);
+
+    transition:
+        opacity 0.9s ease 0.15s,
+        transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.15s;
+}
+
+.csc-about-section.csc-visible .csc-about-right {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* =========================================================
+   BADGE
+========================================================= */
+
+.csc-about-badge {
+    display: inline-flex;
+
+    align-items: center;
+    gap: 10px;
+
+    width: fit-content;
+
+    padding: 9px 17px 9px 11px;
+
+    margin-bottom: 22px;
+
+    border-radius: 50px;
+
+    background: #ffffff;
+
+    border: 1px solid rgba(8, 155, 170, 0.35);
+
+    color: #089baa;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.1px;
+
+    text-transform: uppercase;
+
+    box-shadow:
+        0 5px 20px rgba(8, 155, 170, 0.06);
+}
+
+.csc-about-badge-dot {
+    width: 9px;
+    height: 9px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #089baa;
+
+    box-shadow:
+        0 0 0 6px rgba(8, 155, 170, 0.12);
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.csc-about-title {
+    margin: 0 0 18px;
+
+    color: #03264d;
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: clamp(42px, 3.5vw, 55px);
+
+    line-height: 1.06;
+
+    font-weight: 700;
+
+    letter-spacing: -1.8px;
+}
+
+.csc-about-title .csc-highlight {
+    color: #089baa;
+}
+
+
+/* =========================================================
+   TITLE LINE
+========================================================= */
+
+.csc-title-line {
+    width: 85px;
+    height: 4px;
+
+    margin: 0 0 20px;
+
+    border-radius: 20px;
+
+    background: #089baa;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.csc-about-desc {
+    max-width: 650px;
+
+    margin: 0 0 18px;
+
+    color: #657184;
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    font-weight: 400;
+}
+
+
+/* =========================================================
+   FEATURES
+========================================================= */
+
+.csc-about-features {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 13px;
+
+    margin-top: 15px;
+}
+
+.csc-about-feature {
+    height: 245px;
+    min-width: 0;
+
+    padding: 20px 17px;
+
+    box-sizing: border-box;
+
+    border-radius: 16px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe7ed;
+
+    display: flex;
+    flex-direction: column;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.csc-about-feature:hover {
+    transform: translateY(-6px);
+
+    border-color: rgba(8, 155, 170, 0.35);
+
+    box-shadow:
+        0 18px 40px rgba(3, 38, 77, 0.09);
+}
+
+
+/* Feature icon */
+
+.csc-feature-icon {
+    width: 46px;
+    height: 46px;
+
+    flex-shrink: 0;
+
+    margin-bottom: 15px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background: #089baa;
+
+    color: #ffffff;
+}
+
+.csc-feature-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+
+/* Feature title */
+
+.csc-feature-title {
+    display: block;
+
+    min-height: 44px;
+
+    color: #03264d;
+
+    font-size: 15px;
+
+    line-height: 1.4;
+
+    font-weight: 700;
+}
+
+
+/* Feature line */
+
+.csc-feature-line {
+    width: 35px;
+    height: 3px;
+
+    margin: 11px 0 11px;
+
+    border-radius: 10px;
+
+    background: #089baa;
+}
+
+
+/* Feature description */
+
+.csc-feature-description {
+    margin: 0;
+
+    color: #697586;
+
+    font-size: 12px;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.csc-about-bottom {
+    width: 100%;
+
+    height: 82px;
+
+    flex-shrink: 0;
+
+    margin-top: 25px;
+
+    padding: 13px 14px 13px 20px;
+
+    box-sizing: border-box;
+
+    border-radius: 16px;
+
+    background: #03264d;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 35px rgba(3, 38, 77, 0.14);
+}
+
+
+/* CTA decoration */
+
+.csc-about-bottom::after {
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    right: -80px;
+    top: -100px;
+
+    border-radius: 50%;
+
+    border: 1px dotted rgba(255, 255, 255, 0.18);
+}
+
+
+/* =========================================================
+   TRUST
+========================================================= */
+
+.csc-about-trust {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+.csc-trust-icon {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+}
+
+.csc-trust-icon svg {
+    width: 25px;
+    height: 25px;
+}
+
+.csc-trust-content {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+.csc-trust-content strong {
+    color: #ffffff;
+
+    font-size: 15px;
+
+    font-weight: 700;
+}
+
+.csc-trust-content span {
+    color: rgba(255, 255, 255, 0.65);
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.csc-about-btn {
+    min-height: 50px;
+
+    padding: 0 23px;
+
+    border-radius: 8px;
+
+    background: #089baa;
+
+    color: #ffffff !important;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 11px;
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    text-decoration: none !important;
+
+    position: relative;
+
+    z-index: 3;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.csc-about-btn:hover {
+    background: #0aa9b9;
+
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px rgba(8, 155, 170, 0.30);
+}
+
+.csc-about-btn svg {
+    width: 18px;
+    height: 18px;
+
+    transition: transform 0.3s ease;
+}
+
+.csc-about-btn:hover svg {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes cscRotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes cscQualityFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+
+/* =========================================================
+   LAPTOP
+========================================================= */
+
+@media (max-width: 1200px) {
+
+    .csc-about-container {
+        column-gap: 45px;
+    }
+
+    .csc-about-title {
+        font-size: 46px;
+    }
+
+    .csc-about-feature {
+        padding: 17px 13px;
+    }
+
+    .csc-quality-card {
+        left: -30px;
+    }
+
+    .csc-rotating-circle {
+        right: -60px;
+    }
+
+    .csc-curved-line {
+        right: -82px;
+        height: 235px;
+    }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .csc-about-section {
+        padding: 70px 0;
+    }
+
+    .csc-about-container {
+
+        width: calc(100% - 40px);
+
+        height: auto;
+
+        grid-template-columns: 1fr;
+
+        row-gap: 70px;
+
+        max-width: 720px;
+    }
+
+    .csc-about-left {
+        height: 600px;
+        min-height: 600px;
+    }
+
+    .csc-about-right {
+        height: auto;
+        min-height: 0;
+    }
+
+    .csc-about-image-wrap {
+        width: calc(100% - 70px);
+
+        left: 35px;
+
+        height: 560px;
+    }
+
+    .csc-quality-card {
+        left: 0;
+        bottom: 35px;
+    }
+
+    .csc-rotating-circle {
+        right: -20px;
+        bottom: -20px;
+    }
+
+    .csc-curved-line {
+        right: -48px;
+        bottom: -5px;
+        width: 115px;
+        height: 220px;
+    }
+
+    .csc-about-features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .csc-about-feature {
+        height: 190px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .csc-about-section {
+        padding: 60px 0;
+    }
+
+    .csc-about-container {
+
+        width: calc(100% - 30px);
+
+        row-gap: 55px;
+    }
+
+    .csc-about-left {
+        height: 450px;
+        min-height: 450px;
+    }
+
+    .csc-about-image-wrap {
+
+        width: calc(100% - 45px);
+
+        left: 22px;
+
+        height: 420px;
+
+        top: 15px;
+
+        border-radius: 22px;
+    }
+
+    .csc-about-image {
+        border-radius: 22px;
+    }
+
+    .csc-about-image-wrap::before {
+
+        width: 110px;
+
+        height: 230px;
+
+        right: -15px;
+
+        top: -15px;
+
+        border-radius: 22px;
+    }
+
+
+    /* Quality card */
+
+    .csc-quality-card {
+
+        width: 125px;
+
+        height: 155px;
+
+        left: -3px;
+
+        bottom: 20px;
+
+        padding: 15px 10px;
+
+        border-radius: 18px;
+    }
+
+    .csc-quality-icon {
+
+        width: 42px;
+
+        height: 42px;
+
+        margin-bottom: 8px;
+    }
+
+    .csc-quality-icon svg {
+
+        width: 23px;
+
+        height: 23px;
+    }
+
+    .csc-quality-number {
+
+        font-size: 25px;
+    }
+
+    .csc-quality-text {
+
+        font-size: 11px;
+    }
+
+
+    /* Circle */
+
+    .csc-rotating-circle {
+
+        width: 115px;
+
+        height: 115px;
+
+        right: -10px;
+
+        bottom: -15px;
+    }
+
+    .csc-rotating-circle text {
+
+        font-size: 7px;
+
+        letter-spacing: 1.8px;
+    }
+
+    .csc-circle-center {
+
+        width: 48px;
+
+        height: 48px;
+    }
+
+    .csc-circle-center svg {
+
+        width: 23px;
+
+        height: 23px;
+    }
+
+
+    /* Curved line */
+
+    .csc-curved-line {
+
+        display: block;
+
+        right: -38px;
+
+        bottom: -5px;
+
+        width: 90px;
+
+        height: 185px;
+    }
+
+
+    /* Decorations */
+
+    .csc-dots {
+
+        left: 5px;
+
+        bottom: -15px;
+
+        width: 140px;
+
+        height: 75px;
+    }
+
+
+    /* Right */
+
+    .csc-about-title {
+
+        font-size: 37px;
+
+        line-height: 1.08;
+
+        letter-spacing: -1px;
+    }
+
+    .csc-about-desc {
+
+        font-size: 14px;
+
+        line-height: 1.7;
+    }
+
+    .csc-about-features {
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 10px;
+    }
+
+    .csc-about-feature {
+
+        height: 180px;
+
+        padding: 15px 12px;
+    }
+
+    .csc-feature-icon {
+
+        width: 40px;
+
+        height: 40px;
+    }
+
+    .csc-feature-icon svg {
+
+        width: 20px;
+
+        height: 20px;
+    }
+
+    .csc-feature-title {
+
+        font-size: 13px;
+    }
+
+    .csc-feature-description {
+
+        font-size: 11px;
+    }
+
+
+    /* CTA */
+
+    .csc-about-bottom {
+
+        height: auto;
+
+        min-height: 150px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        padding: 16px;
+    }
+
+    .csc-about-btn {
+
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+    .csc-about-left {
+
+        height: 400px;
+
+        min-height: 400px;
+    }
+
+    .csc-about-image-wrap {
+
+        height: 370px;
+
+        width: calc(100% - 35px);
+
+        left: 17px;
+    }
+
+    .csc-quality-card {
+
+        width: 112px;
+
+        height: 140px;
+
+        padding: 13px 8px;
+    }
+
+    .csc-quality-number {
+
+        font-size: 22px;
+    }
+
+    .csc-quality-text {
+
+        font-size: 10px;
+    }
+
+    .csc-rotating-circle {
+
+        width: 100px;
+
+        height: 100px;
+
+        right: -7px;
+    }
+
+    .csc-curved-line {
+
+        right: -32px;
+
+        width: 78px;
+
+        height: 165px;
+    }
+
+    .csc-about-title {
+
+        font-size: 32px;
+    }
+
+    .csc-about-features {
+
+        grid-template-columns: 1fr;
+    }
+
+    .csc-about-feature {
+
+        height: auto;
+
+        min-height: 145px;
+
+        display: grid;
+
+        grid-template-columns: 42px 1fr;
+
+        column-gap: 12px;
+
+        align-items: center;
+    }
+
+    .csc-feature-icon {
+
+        grid-row: span 3;
+
+        margin-bottom: 0;
+    }
+
+    .csc-feature-title {
+
+        min-height: auto;
+    }
+
+    .csc-feature-line {
+
+        margin: 8px 0;
+    }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .csc-about-left,
+    .csc-about-right {
+
+        opacity: 1 !important;
+
+        transform: none !important;
+
+        transition: none !important;
+    }
+
+    .csc-rotating-circle,
+    .csc-quality-card {
+
+        animation: none !important;
+    }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* =========================================================
+   COURSES SECTION
+========================================================= */
+
+.csc-courses-section {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    padding: 80px 0 0px;
+    background: #ffffff;
+    font-family: 'Outfit', sans-serif;
+    color: #03264d;
+}
+
+/* Background decoration */
+
+.csc-courses-section::before {
+    content: "";
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    border-radius: 50%;
+    background: rgba(8, 155, 170, 0.045);
+    top: -300px;
+    left: -220px;
+    pointer-events: none;
+}
+
+.csc-courses-section::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: rgba(3, 38, 77, 0.025);
+    right: -220px;
+    bottom: -260px;
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.csc-courses-container {
+    width: calc(100% - 60px);
+    max-width: 1320px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.csc-courses-header {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 70px;
+    align-items: end;
+    margin-bottom: 55px;
+}
+
+
+/* Left */
+
+.csc-courses-header-left {
+    opacity: 0;
+    transform: translateX(-45px);
+    transition:
+        opacity .9s ease,
+        transform .9s cubic-bezier(.16, 1, .3, 1);
+}
+
+.csc-courses-section.csc-courses-visible .csc-courses-header-left {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* Badge */
+
+.csc-courses-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 9px 17px 9px 11px;
+
+    margin-bottom: 20px;
+
+    border-radius: 50px;
+
+    background: #ffffff;
+
+    border: 1px solid rgba(8, 155, 170, .35);
+
+    color: #089baa;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+
+    box-shadow:
+        0 5px 20px rgba(8, 155, 170, .06);
+}
+
+.csc-courses-badge-dot {
+    width: 9px;
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: #089baa;
+
+    box-shadow:
+        0 0 0 6px rgba(8, 155, 170, .12);
+
+    animation: cscCoursePulse 2s ease-in-out infinite;
+}
+
+@keyframes cscCoursePulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(.75);
+        opacity: .55;
+    }
+}
+
+
+/* Heading */
+
+.csc-courses-title {
+    margin: 0;
+
+    max-width: 760px;
+
+    font-size: clamp(40px, 4vw, 58px);
+
+    line-height: 1.05;
+
+    font-weight: 700;
+
+    letter-spacing: -2px;
+
+    color: #03264d;
+}
+
+.csc-courses-title span {
+    color: #089baa;
+}
+
+
+/* Right */
+
+.csc-courses-header-right {
+    opacity: 0;
+    transform: translateX(45px);
+
+    transition:
+        opacity .9s ease .15s,
+        transform .9s cubic-bezier(.16, 1, .3, 1) .15s;
+}
+
+.csc-courses-section.csc-courses-visible .csc-courses-header-right {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+/* Description */
+
+.csc-courses-description {
+    margin: 0 0 25px;
+
+    max-width: 520px;
+
+    color: #697586;
+
+    font-size: 15px;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   MODERN COURSE BUTTON
+========================================================= */
+
+.csc-courses-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    min-height: 52px;
+
+    padding: 0 24px;
+
+    background: #089baa;
+
+    color: #ffffff !important;
+
+    border-radius: 9px;
+
+    text-decoration: none !important;
+
+    font-family: 'Outfit', sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: .8px;
+
+    text-transform: uppercase;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 12px 28px rgba(8, 155, 170, .20);
+
+    transition:
+        transform .3s ease,
+        background .3s ease,
+        box-shadow .3s ease;
+}
+
+.csc-courses-button::before {
+    content: "";
+
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .15);
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    transition:
+        width .55s ease,
+        height .55s ease;
+}
+
+.csc-courses-button span,
+.csc-courses-button svg {
+    position: relative;
+    z-index: 2;
+}
+
+.csc-courses-button:hover {
+    background: #03264d;
+
+    color: #ffffff !important;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 16px 35px rgba(3, 38, 77, .20);
+}
+
+.csc-courses-button:hover::before {
+    width: 280px;
+    height: 280px;
+}
+
+.csc-courses-button svg {
+    width: 18px;
+    height: 18px;
+
+    transition:
+        transform .3s ease;
+}
+
+.csc-courses-button:hover svg {
+    transform: translateX(5px);
+}
+
+
+/* =========================================================
+   COURSE GRID
+========================================================= */
+
+.csc-courses-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+
+/* =========================================================
+   COURSE CARD
+========================================================= */
+
+.csc-course-card {
+    position: relative;
+
+    min-height: 390px;
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5ebef;
+
+    box-shadow:
+        0 15px 45px rgba(3, 38, 77, .06);
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    opacity: 0;
+    transform: translateY(45px);
+
+    transition:
+        opacity .75s ease,
+        transform .75s cubic-bezier(.16, 1, .3, 1),
+        box-shadow .4s ease,
+        border-color .4s ease;
+}
+
+
+/* Reveal */
+
+.csc-courses-section.csc-courses-visible .csc-course-card {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.csc-courses-section.csc-courses-visible .csc-course-card:nth-child(1) {
+    transition-delay: .05s;
+}
+
+.csc-courses-section.csc-courses-visible .csc-course-card:nth-child(2) {
+    transition-delay: .12s;
+}
+
+.csc-courses-section.csc-courses-visible .csc-course-card:nth-child(3) {
+    transition-delay: .19s;
+}
+
+.csc-courses-section.csc-courses-visible .csc-course-card:nth-child(4) {
+    transition-delay: .26s;
+}
+
+.csc-courses-section.csc-courses-visible .csc-course-card:nth-child(5) {
+    transition-delay: .33s;
+}
+
+.csc-courses-section.csc-courses-visible .csc-course-card:nth-child(6) {
+    transition-delay: .40s;
+}
+
+
+/* Teal corner */
+
+.csc-course-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 150px;
+    height: 150px;
+
+    right: -75px;
+    top: -75px;
+
+    border-radius: 50%;
+
+    background: rgba(8, 155, 170, .06);
+
+    transition:
+        transform .5s ease,
+        background .5s ease;
+}
+
+
+/* Bottom line */
+
+.csc-course-card::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 4px;
+
+    background: #089baa;
+
+    transition:
+        width .45s ease;
+}
+
+
+/* Hover */
+
+.csc-course-card:hover {
+    transform: translateY(-9px) !important;
+
+    border-color: rgba(8, 155, 170, .28);
+
+    box-shadow:
+        0 25px 60px rgba(3, 38, 77, .11);
+}
+
+.csc-course-card:hover::before {
+    transform: scale(2.1);
+
+    background: rgba(8, 155, 170, .10);
+}
+
+.csc-course-card:hover::after {
+    width: 100%;
+}
+
+
+/* =========================================================
+   CARD TOP
+========================================================= */
+
+.csc-course-top {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 28px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Number */
+
+.csc-course-number {
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    color: #089baa;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+}
+
+.csc-course-number::after {
+    content: "";
+
+    width: 28px;
+    height: 1px;
+
+    background: #b9dfe3;
+}
+
+
+/* Category */
+
+.csc-course-category {
+    padding: 6px 10px;
+
+    border-radius: 30px;
+
+    background: #f2fafb;
+
+    color: #089baa;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: .7px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.csc-course-icon {
+    width: 62px;
+    height: 62px;
+
+    border-radius: 17px;
+
+    background: #f0fafb;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 25px;
+
+    position: relative;
+
+    z-index: 2;
+
+    transition:
+        background .35s ease,
+        transform .35s ease;
+}
+
+.csc-course-icon svg {
+    width: 29px;
+    height: 29px;
+
+    stroke: #089baa;
+
+    fill: none;
+
+    stroke-width: 1.8;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    transition:
+        stroke .35s ease;
+}
+
+.csc-course-card:hover .csc-course-icon {
+    background: #089baa;
+
+    transform: rotate(-4deg) scale(1.06);
+}
+
+.csc-course-card:hover .csc-course-icon svg {
+    stroke: #ffffff;
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.csc-course-title {
+    margin: 0 0 13px;
+
+    color: #03264d;
+
+    font-size: 23px;
+
+    line-height: 1.2;
+
+    font-weight: 700;
+
+    letter-spacing: -.5px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.csc-course-description {
+    margin: 0;
+
+    color: #697586;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    max-width: 340px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================================
+   CARD BOTTOM
+========================================================= */
+
+.csc-course-bottom {
+    margin-top: auto;
+
+    padding-top: 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Learn text */
+
+.csc-course-learn {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #03264d;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: .8px;
+
+    text-transform: uppercase;
+
+    transition:
+        color .3s ease,
+        gap .3s ease;
+}
+
+.csc-course-learn svg {
+    width: 16px;
+    height: 16px;
+
+    stroke: #089baa;
+
+    fill: none;
+
+    stroke-width: 2;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.csc-course-card:hover .csc-course-learn {
+    color: #089baa;
+
+    gap: 12px;
+}
+
+
+/* Small circle */
+
+.csc-course-round-arrow {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 50%;
+
+    border: 1px solid #dce7eb;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    transition:
+        background .3s ease,
+        border-color .3s ease,
+        transform .3s ease;
+}
+
+.csc-course-round-arrow svg {
+    width: 15px;
+    height: 15px;
+
+    stroke: #03264d;
+
+    fill: none;
+
+    stroke-width: 2;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.csc-course-card:hover .csc-course-round-arrow {
+    background: #089baa;
+
+    border-color: #089baa;
+
+    transform: rotate(-45deg);
+}
+
+.csc-course-card:hover .csc-course-round-arrow svg {
+    stroke: #ffffff;
+}
+
+
+/* =========================================================
+   FEATURED CARD
+========================================================= */
+
+.csc-course-card.csc-course-featured {
+    background: #03264d;
+
+    border-color: #03264d;
+
+    box-shadow:
+        0 20px 55px rgba(3, 38, 77, .16);
+}
+
+.csc-course-featured .csc-course-number {
+    color: #63d4dd;
+}
+
+.csc-course-featured .csc-course-number::after {
+    background: rgba(255, 255, 255, .25);
+}
+
+.csc-course-featured .csc-course-category {
+    background: rgba(255, 255, 255, .10);
+
+    color: #ffffff;
+}
+
+.csc-course-featured .csc-course-icon {
+    background: #089baa;
+}
+
+.csc-course-featured .csc-course-icon svg {
+    stroke: #ffffff;
+}
+
+.csc-course-featured .csc-course-title {
+    color: #ffffff;
+}
+
+.csc-course-featured .csc-course-description {
+    color: rgba(255, 255, 255, .68);
+}
+
+.csc-course-featured .csc-course-learn {
+    color: #ffffff;
+}
+
+.csc-course-featured .csc-course-round-arrow {
+    border-color: rgba(255, 255, 255, .25);
+}
+
+.csc-course-featured .csc-course-round-arrow svg {
+    stroke: #ffffff;
+}
+
+.csc-course-featured::before {
+    background: rgba(8, 155, 170, .13);
+}
+
+.csc-course-featured:hover {
+    border-color: #03264d;
+    box-shadow:
+        0 30px 70px rgba(3, 38, 77, .25);
+}
+
+
+/* =========================================================
+   BOTTOM INFO STRIP
+========================================================= */
+
+.csc-courses-bottom {
+    margin-top: 32px;
+
+    padding: 18px 22px;
+
+    border-radius: 18px;
+
+    background: #f7fbfc;
+
+    border: 1px solid #e3eef0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    opacity: 0;
+    transform: translateY(25px);
+
+    transition:
+        opacity .8s ease .5s,
+        transform .8s ease .5s;
+}
+
+.csc-courses-section.csc-courses-visible .csc-courses-bottom {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Info */
+
+.csc-courses-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+}
+
+.csc-courses-info-icon {
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #089baa;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.csc-courses-info-icon svg {
+    width: 20px;
+    height: 20px;
+
+    stroke: #ffffff;
+
+    fill: none;
+
+    stroke-width: 2;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.csc-courses-info strong {
+    display: block;
+
+    color: #03264d;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    margin-bottom: 2px;
+}
+
+.csc-courses-info span {
+    display: block;
+
+    color: #718096;
+
+    font-size: 11px;
+}
+
+
+/* Bottom CTA */
+
+.csc-courses-bottom-link {
+    color: #089baa;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    text-decoration: none !important;
+
+    text-transform: uppercase;
+
+    letter-spacing: .7px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    transition:
+        color .3s ease,
+        gap .3s ease;
+}
+
+.csc-courses-bottom-link svg {
+    width: 16px;
+    height: 16px;
+
+    stroke: currentColor;
+
+    fill: none;
+
+    stroke-width: 2;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.csc-courses-bottom-link:hover {
+    color: #03264d;
+
+    gap: 12px;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .csc-courses-section {
+        padding: 80px 0 90px;
+    }
+
+    .csc-courses-header {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .csc-courses-title {
+        font-size: 46px;
+    }
+
+    .csc-courses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .csc-course-card {
+        min-height: 370px;
+    }
+}
+
+
+/* =========================================================
+   TABLET PORTRAIT
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .csc-courses-container {
+        width: calc(100% - 40px);
+    }
+
+    .csc-courses-header {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        align-items: start;
+    }
+
+    .csc-courses-header-right {
+        max-width: 600px;
+    }
+
+    .csc-courses-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .csc-course-card {
+        min-height: 350px;
+    }
+
+    .csc-courses-bottom {
+        align-items: flex-start;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .csc-courses-section {
+        padding: 65px 0 70px;
+    }
+
+    .csc-courses-container {
+        width: calc(100% - 30px);
+    }
+
+    .csc-courses-title {
+        font-size: 38px;
+        line-height: 1.08;
+        letter-spacing: -1.2px;
+    }
+
+    .csc-courses-description {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .csc-courses-button {
+        min-height: 50px;
+        padding: 0 20px;
+    }
+
+    .csc-courses-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .csc-course-card {
+        min-height: 340px;
+        padding: 24px;
+        border-radius: 20px;
+    }
+
+    .csc-course-title {
+        font-size: 22px;
+    }
+
+    .csc-course-description {
+        font-size: 13px;
+    }
+
+    .csc-courses-bottom {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 18px;
+    }
+
+    .csc-courses-bottom-link {
+        width: 100%;
+        justify-content: center;
+        padding-top: 5px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .csc-courses-section {
+        padding: 55px 0 60px;
+    }
+
+    .csc-courses-title {
+        font-size: 33px;
+    }
+
+    .csc-courses-badge {
+        font-size: 10px;
+    }
+
+    .csc-course-card {
+        min-height: 320px;
+        padding: 21px;
+    }
+
+    .csc-course-icon {
+        width: 55px;
+        height: 55px;
+        border-radius: 15px;
+    }
+
+    .csc-course-icon svg {
+        width: 26px;
+        height: 26px;
+    }
+
+    .csc-course-title {
+        font-size: 20px;
+    }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .csc-course-card,
+    .csc-courses-header-left,
+    .csc-courses-header-right,
+    .csc-courses-bottom {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+    .csc-course-card:hover {
+        transform: none !important;
+    }
+
+    .csc-course-card::before,
+    .csc-course-card::after {
+        transition: none !important;
+    }
+}
